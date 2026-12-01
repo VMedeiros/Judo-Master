@@ -7,7 +7,7 @@
 
 import { ChangeDetectionStrategy, Component, inject, output } from '@angular/core';
 
-import { APP_NAME, AUTHOR, JUDOKAN_URL } from '../../core/constants/app.constants';
+import { APP_NAME, CREDIT, JUDOKAN_URL } from '../../core/constants/app.constants';
 import { SettingsService } from '../../core/settings.service';
 import { APP_VERSION } from '../../environments/version';
 
@@ -66,14 +66,14 @@ import { APP_VERSION } from '../../environments/version';
               </a>
             </li>
             <li>
-              Desenvolvido por
+              Criado por
               <a
-                [href]="author.linkedin"
+                [href]="credit.url"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="font-semibold text-gray-900 underline-offset-2 hover:underline dark:text-white"
               >
-                {{ author.name }}
+                {{ credit.name }}
                 <span class="sr-only">(abre em nova aba)</span>
               </a>
             </li>
@@ -89,7 +89,7 @@ export class FooterComponent {
 
   public readonly appName = APP_NAME;
   public readonly version = APP_VERSION;
-  public readonly author = AUTHOR;
+  public readonly credit = CREDIT;
   /** The dojo management system this app is the companion of. */
   public readonly judokanUrl = JUDOKAN_URL;
   public readonly currentYear = new Date().getFullYear();

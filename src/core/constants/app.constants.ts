@@ -1,9 +1,9 @@
 export const APP_NAME = 'Judô Master';
 
-/** Who builds the app; credited in the footer. */
-export const AUTHOR = {
-  name: 'Victor Medeiros',
-  linkedin: 'https://www.linkedin.com/in/victormedeiros95/',
+/** Who builds the app; credited in the footer, linking to its site. */
+export const CREDIT = {
+  name: 'VMTech',
+  url: 'https://vmtech95.web.app/',
 } as const;
 
 /** The published address (GitHub Pages): canonical URLs and link previews point here, from every build. */
